@@ -59,7 +59,7 @@ x 2
 
 - org.jetbrains.kotlin:kotlin
 
-  - 2.4.21: ??
+  - 2.4.21: ✔
   - 2.4.10: ✔(Dagger 2.60)
     - [Context parameters, Explicit backing fields, UUID](https://kotlinlang.org/docs/whatsnew24.html#new-stable-features)
     - ~~`annotation-default-target=param-property`~~
@@ -358,7 +358,7 @@ x 2
 
 - [androidx.core:core](https://developer.android.com/jetpack/androidx/releases/core)
 
-  - 1.19.1: ??
+  - 1.19.1: ✔
   - 1.19.0: ✔(Android SDK 37)
     - ~~ktx~~
     - `TextAttributeCompat`
@@ -473,7 +473,7 @@ x 2
 
 - [androidx.navigation3](https://developer.android.com/jetpack/androidx/releases/navigation3)
 
-  - 1.2.0: ??
+  - 1.2.0: ✔
     - `ResultEventBus`, `rememberResultEventBus`
   - 1.1.6: ✔
 
@@ -502,7 +502,7 @@ x 2
 
 - [androidx.work:work](https://developer.android.com/jetpack/androidx/releases/work)
 
-  - 2.12.0: ??
+  - 2.12.0: ✔
   - 2.11.2: ✔
   - 2.11.1: ✔
   - 2.11.0: ✔
@@ -799,7 +799,7 @@ x 2
   
 - [io.coil-kt](https://github.com/coil-kt/coil)
 
-  - 3.6.3: ??(Android 17(37))
+  - 3.6.3: ✔(Android 17(37))
   - 3.5.0: ✔(Kotlin 2.4)
   - 3.4.0: ⬆️(Kotlin 2.3)
     - `ImageRequest.Builder.useExistingImageAsPlaceholder` enables crossfading from the previous image when no placeholder is set.
@@ -863,7 +863,7 @@ x 2
 
 - [io.github.ben-manes.versions](https://github.com/ben-manes/gradle-versions-plugin)
 
-  - 0.67.0: ??
+  - 0.67.0: ✔
   - 0.66.0: ✔
   - 0.64.0: ✔
   - 0.61.0: ✔(Renamed to `io.github.ben-manes.versions`)
@@ -904,7 +904,7 @@ x 2
 
 - [com.tencent.tav:libpag](https://github.com/Tencent/libpag/releases)
 
-  - 4.5.98: ??
+  - 4.5.98: ✔
   - 4.5.85: ⚠️ Not working until Android 8(26)
   - 4.5.27: ✔
   - 4.5.12: ✔
@@ -955,7 +955,7 @@ x 2
 
 - com.umeng.umsdk:apm
 
-  - 2.1.0: ??
+  - 2.1.0: ✔
   - 2.0.8: ✔
   - 2.0.6: ✔
   - 2.0.4: ✔
@@ -971,7 +971,7 @@ x 2
 
 - [com.qiniu:qiniu-android-sdk](https://github.com/qiniu/android-sdk/releases)
 
-  - 8.11.0: ✔
+  - 8.11.0: ⚠️(Requires the latest conscrypt to support 16KB page size)
   - 8.9.2: ✔
   - 8.9.1: ✔
   - 8.8.0: ✔
