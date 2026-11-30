@@ -177,7 +177,6 @@ theme_config:
   # External url should start with http:// or https://
   menu:
     home: / || fa fa-home
-    Deps: /dependencies/ || fa fa-code
     # about: /about/ || fa fa-user
     #tags: /tags/ || fa fa-tags
     categories: /categories/ || fa fa-th
